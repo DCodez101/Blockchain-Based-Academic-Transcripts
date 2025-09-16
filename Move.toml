@@ -1,0 +1,15 @@
+[package]
+name = "todo_list"
+version = "1.0.0"
+authors = []
+
+[addresses]
+todo_addr="0x310537ebc702335730709b62f18ea91c426db52c6e7f395ced7e3b050ea38ed1"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
